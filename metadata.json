@@ -1,0 +1,6 @@
+{
+  "name": "ADB Web Controller",
+  "description": "A comprehensive web-based controller for Android devices using ADB CLI. Pair, connect, send remote key events, view screenshots, manage packages, and run shell commands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
